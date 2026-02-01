@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RestorApp</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <section id="login-view">
+        <form id="login-form">
+            <h1>RestorApp</h1>
+            <input type="email" id="login-email" required placeholder="Ingresa tu email">
+            <button type="submit">Ingresar</button>
+        </form>
+    </section>
+
+    <nav id="main-nav" style="display:none">
+        <div class="nav-links">
+            <button onclick="switchView('user-view')">Menú</button>
+            <button onclick="switchView('profile-view')">Mi Perfil</button>
+            <button id="nav-admin" style="display:none" onclick="switchView('admin-view')">Panel Admin</button>
+            <button onclick="logout()">Cerrar Sesión</button>
+        </div>
+    </nav>
+
+    <main>
+        <div id="user-view" style="display:none">
+            <div id="menu-grid"></div>
+            <div id="cart-summary">
+                <h3>Tu Pedido</h3>
+                <ul id="cart-list"></ul>
+                <p>Total: $<span id="cart-total">0</span></p>
+                <button id="btn-confirm" disabled onclick="confirmOrder()">Confirmar Pedido</button>
+            </div>
+            <div id="my-orders-section">
+                <h3>Mis Pedidos</h3>
+                <div id="my-orders-list"></div>
+            </div>
+        </div>
+
+        <div id="admin-view" style="display:none">
+            <h2>Gestión de Pedidos</h2>
+            <div class="filters">
+                <button onclick="filterOrders('todos')">Todos</button>
+                <button onclick="filterOrders('pendiente')">Pendientes</button>
+            </div>
+            <div id="admin-orders-container"></div>
+        </div>
+
+        <div id="profile-view" style="display:none">
+            <div id="profile-content"></div>
+        </div>
+    </main>
+    <script src="./app.js"></script>
+</body>
+</html>

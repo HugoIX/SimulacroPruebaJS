@@ -1,0 +1,42 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Hugo",
+            "email": "user@restorapp.com",
+            "role": "user"
+        },
+        {
+            "id": 2,
+            "name": "Admin",
+            "email": "admin@restorapp.com",
+            "role": "admin"
+        }
+    ],
+    "menu": [
+        {
+            "id": 101,
+            "name": "Pizza Pepperoni",
+            "price": 12,
+            "category": "Pizza"
+        },
+        {
+            "id": 102,
+            "name": "Hamburguesa Clasica",
+            "price": 10,
+            "category": "Burgers"
+        },
+        {
+            "id": 103,
+            "name": "Ensalada Cesar",
+            "price": 8, 
+            "category": "Salads"
+        },
+        {
+            "id": 104,
+            "name": "Pasta Carbonara",
+            "price": 14,
+            "category": "Pasta"
+        }
+    ]
+}
